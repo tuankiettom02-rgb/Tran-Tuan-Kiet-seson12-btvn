@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f6f7fb;
+}
+
+/* SECTION */
+.pricing{
+    padding:60px 5%;
+    text-align:center;
+}
+
+/* TITLE */
+.title .badge{
+    background:#eef2ff;
+    color:#4f46e5;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.title h2{
+    margin:15px 0 8px;
+    font-size:28px;
+}
+
+.title p{
+    color:#666;
+    font-size:14px;
+}
+
+/* LIST */
+.pricing-list{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+/* CARD */
+.card{
+    background:white;
+    width:300px;
+    padding:30px 25px;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.05);
+    text-align:left;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* ACTIVE */
+.card.active{
+    border:2px solid #2563eb;
+    transform:scale(1.05);
+}
+
+/* PRICE */
+.card h3{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.price{
+    text-align:center;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.price span{
+    font-size:26px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+.price.contact{
+    font-size:24px;
+    color:#2563eb;
+    font-weight:bold;
+}
+
+/* LIST */
+.card ul{
+    list-style:none;
+    margin-bottom:25px;
+}
+
+.card li{
+    font-size:14px;
+    margin-bottom:10px;
+    color:#555;
+}
+
+/* BUTTON */
+.btn,
+.btn-outline{
+    display:block;
+    text-align:center;
+    padding:10px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.btn{
+    background:#2563eb;
+    color:white;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+.btn-outline{
+    border:1.5px solid #2563eb;
+    color:#2563eb;
+}
+
+.btn-outline:hover{
+    background:#2563eb;
+    color:white;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width:1024px){
+    .pricing-list{
+        gap:20px;
+    }
+}
+
+/* Mobile */
+@media (max-width:768px){
+    .pricing-list{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:100%;
+        max-width:360px;
+    }
+
+    .card.active{
+        transform:scale(1);
+    }
+}
